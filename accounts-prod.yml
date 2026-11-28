@@ -2,10 +2,10 @@ build:
   version: 2
 
 accounts:
-  message: "welcome"
+  message: "{cipher}ecacfc8b5fc98fab9fc9686f54610d69a670a0d5c16b0674dbc3c2d76b33b0b1"
   contactDetails:
-    name: "Priyanshu"
-    email: "xyz@gmail.com"
+    name: "{cipher}3574201ffac3a7d75c0115bd85fa4f7c045d6d20b552becb055b7db3076c34c5"
+    email: "{cipher}c5ab59cffd3e86ee5602d06d5e5b26df9ce3cd810c9070e74d08c6ba38fc2fb0"
   onCallSupport:
     -(555) 555 -1234
     -(555) 523 -1345
